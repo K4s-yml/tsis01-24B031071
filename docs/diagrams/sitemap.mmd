@@ -1,0 +1,17 @@
+graph TD
+    Root["/ (index.html — Trilingual Single-Page Portfolio)"]
+    NotFound["/404.html (Localized Error Page)"]
+
+    Root --> Header["Sticky Navigation Bar (Desktop Links / Mobile Menu + kk/ru/en Switcher)"]
+    Root --> S1["#intro [data-section='intro']"]
+    Root --> S2["#education [data-section='education']"]
+    Root --> S3["#subjects [data-section='subjects']"]
+    Root --> S4["#activities [data-section='activities']"]
+    Root --> S5["#projects [data-section='projects']"]
+    Root --> S6["#plans [data-section='plans']"]
+    Root --> S7["#contact [data-section='contact']"]
+    Root --> S8["#privacy [data-section='privacy']"]
+
+    S5 --> Ext1["HTTPS: github.com/K4s-yml/ml-fastapi-docker"]
+    S7 --> Ext2["HTTPS: github.com/K4s-yml"]
+    NotFound --> Root

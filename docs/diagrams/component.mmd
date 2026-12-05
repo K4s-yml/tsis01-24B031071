@@ -1,0 +1,47 @@
+classDiagram
+    class IndexPage {
+        +lang: string
+        +header: StickyNav
+        +sections: Section[8]
+        +contactForm: HTMLFormElement
+    }
+
+    class NotFoundPage {
+        +lang: string
+        +backHomeLink: HTMLAnchorElement
+    }
+
+    class LanguageController {
+        -supportedLangs: string[]
+        -defaultLang: string
+        +initLanguage() string
+        +setLanguage(lang: string) void
+        +applyTranslations(lang: string) void
+        +syncUrlParam(lang: string) void
+    }
+
+    class TranslationDictionary {
+        +kk: Record~string, string~
+        +ru: Record~string, string~
+        +en: Record~string, string~
+    }
+
+    class NavigationController {
+        -menuButton: HTMLButtonElement
+        -navDrawer: HTMLElement
+        +toggleMobileMenu() void
+        +closeMobileMenu() void
+    }
+
+    class ContactFormValidator {
+        -form: HTMLFormElement
+        +validateInputs(name, email, message) ValidationResult
+        +sanitizeText(raw: string) string
+        +renderPreview(cleanData) void
+    }
+
+    IndexPage --> LanguageController : delegates i18n
+    NotFoundPage --> LanguageController : delegates i18n
+    LanguageController --> TranslationDictionary : reads strings
+    IndexPage --> NavigationController : binds data-testid="menu"
+    IndexPage --> ContactFormValidator : binds submit event
