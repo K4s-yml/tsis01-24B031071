@@ -1,0 +1,17 @@
+sequenceDiagram
+    actor Visitor
+    participant Browser as Browser DOM (index.html)
+    participant App as main.js (Controller)
+    participant Dict as translations.js (kk/ru/en)
+    participant Storage as localStorage & URL
+
+    Visitor->>Browser: Opens website (or clicks data-testid="lang-kk|ru|en")
+    Browser->>App: DOMContentLoaded / click event
+    App->>Storage: Check ?lang= query param, then localStorage("tsis01_lang")
+    Storage-->>App: Return resolved lang ("en" | "ru" | "kk")
+    App->>Dict: Lookup translation bundle for resolved lang
+    Dict-->>App: Return key-value strings & metadata
+    App->>Browser: Set <html lang="resolved_lang"> and document.title
+    App->>Browser: Update all [data-i18n] nodes, aria-labels, and active button state
+    App->>Storage: Persist selected lang in localStorage and update URL state
+    Browser-->>Visitor: Renders localized UI immediately without page reload
