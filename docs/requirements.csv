@@ -1,1 +1,30 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch website language between kk ru and en on every main page and update html lang attribute,high,1
+FR-02,FR,,Home intro section displays concise engineering summary and visible language selector buttons,high,1
+FR-03,FR,,Education section displays KBTU Computer Systems and Software major and previous high school without grades,high,1
+FR-04,FR,,Subjects section displays completed university courses and technical portfolio with accurate descriptions,high,1
+FR-05,FR,,Activities section displays hobbies verified achievements and extracurricular activities,medium,1
+FR-06,FR,,Projects section displays ML and software engineering projects with safe public GitHub links,high,1
+FR-07,FR,,Plans section displays future graduate study and ML MLOps career roadmap,medium,1
+FR-08,FR,,Contact and privacy sections provide safe contact links client-side validated inquiry form and privacy notice,high,2
+FR-09,FR,,Mobile viewport provides accessible menu toggle button and missing paths render localized 404 page,medium,2
+NFR-01,NFR,,Layout renders cleanly from 375 px mobile width to desktop with zero horizontal overflow,high,1
+NFR-02,NFR,,Pages include semantic landmarks meaningful titles image alt text keyboard focus and reduced-motion support,high,2
+NFR-03,NFR,,Site and public repository contain zero phone numbers home addresses grades documents or secrets,high,1
+NFR-04,NFR,,Deployed site and all external links enforce HTTPS and sanitize client-side form inputs,high,2
+NFR-05,NFR,,Static site bundle stays under 150 KB with zero external blocking dependencies for fast load times,medium,2
+NFR-06,NFR,,All trilingual strings are decoupled into a UTF-8 JavaScript dictionary with consistent keys across kk ru en,high,1
+US-01,US,FR-01,"As a visitor, I want to switch the site language between Kazakh, Russian, and English so I can read all content comfortably",high,1
+AC-01,AC,US-01,"Given the website is open, When I click data-testid lang-kk or lang-ru or lang-en, Then all visible text metadata and html lang update to the chosen language",high,1
+US-02,US,FR-02,"As an ML or MLOps recruiter, I want to see the owner's engineering focus and project links immediately so I can evaluate technical fit",high,1
+AC-02,AC,US-02,"Given a recruiter opens the home page, When they view intro and projects sections, Then clear ML MLOps positioning and working HTTPS GitHub links are displayed",high,1
+US-03,US,FR-03,"As a course instructor, I want to inspect verified KBTU education, completed subjects, and future plans so I can grade TSIS 01 completeness",high,1
+AC-03,AC,US-03,"Given the main page is loaded, When I inspect education subjects activities and plans sections, Then all required academic details appear without private grades",high,1
+US-04,US,FR-08,"As a visitor, I want to validate and prepare an inquiry via the contact form without exposing private phone or address details",medium,2
+AC-04,AC,US-04,"Given the contact section, When I submit invalid fields, Then localized validation errors appear; When valid, Then a safe mailto draft triggers",medium,2
+US-05,US,NFR-01,"As a mobile user on a 375 px screen, I want to open the mobile menu and switch languages without horizontal scrolling",high,1
+AC-05,AC,US-05,"Given a 375 px wide viewport, When I tap data-testid menu and switch language or navigate, Then navigation works and horizontal scroll width equals 375 px",high,1
+US-06,US,NFR-03,"As the site owner, I want an explicit privacy notice and zero sensitive data in the repository so public hosting remains safe",high,1
+AC-06,AC,US-06,"Given the privacy section and public repository, When inspecting data-section privacy and git files, Then a localized privacy statement appears and no sensitive data exists",high,1
+US-07,US,NFR-02,"As a keyboard or motion-sensitive visitor, I want visible focus outlines and reduced-motion support so the interface is accessible",medium,2
+AC-07,AC,US-07,"Given keyboard Tab navigation or prefers-reduced-motion reduce, When interacting with controls or scrolling, Then focus rings are visible and animations are suppressed",medium,2
