@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Niyazbekov Olzhas — 3rd-year Computer Systems and Software student at KBTU focused on ML, MLOps, and Infrastructure engineering.">
+  <meta name="theme-color" content="#09111E">
+  <title>Niyazbekov Olzhas — ML, MLOps &amp; Infrastructure</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/translations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#intro" class="brand" aria-label="Niyazbekov Olzhas Home">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 36 36" role="img" aria-label="ON geometric monogram">
+          <rect x="1.5" y="1.5" width="33" height="33" rx="8" fill="#101C30" stroke="#D9C39E" stroke-width="1.5"/>
+          <circle cx="13" cy="18" r="5.5" fill="none" stroke="#E5D4B7" stroke-width="1.8"/>
+          <path d="M22 23.5V12.5L28 23.5V12.5" fill="none" stroke="#E5D4B7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name" data-i18n="brand_name">Olzhas N.</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#education" data-i18n="nav_education">Education</a>
+        <a href="#subjects" data-i18n="nav_subjects">Subjects</a>
+        <a href="#activities" data-i18n="nav_activities">Activities</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#plans" data-i18n="nav_plans">Plans</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+          <button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn active" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          data-testid="menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#education" data-i18n="nav_education">Education</a>
+        <a href="#subjects" data-i18n="nav_subjects">Subjects</a>
+        <a href="#activities" data-i18n="nav_activities">Activities</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#plans" data-i18n="nav_plans">Plans</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+        <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. INTRO -->
+    <section id="intro" class="section hero-section" data-section="intro">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">KBTU · Computer Systems &amp; Software · Almaty</p>
+          <h1 class="hero-title" data-i18n="hero_title">Niyazbekov Olzhas</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Building reproducible machine learning services, containerized backends, and reliable Linux infrastructure.
+          </p>
+          <p class="hero-bio" data-i18n="hero_bio">
+            Third-year undergraduate at Kazakh-British Technical University focused on the intersection of Machine Learning, MLOps, and systems engineering—turning models into observable, containerized software.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero_cta_projects">Explore Projects</a>
+            <a href="https://github.com/K4s-yml" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="hero_cta_github">GitHub Profile ↗</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Engineering Focus Summary">
+          <div class="card-badge" data-i18n="focus_badge">SYSTEM PROFILE</div>
+          <ul class="focus-list">
+            <li>
+              <span class="focus-label" data-i18n="focus_role_label">Focus</span>
+              <span class="focus-value" data-i18n="focus_role_value">ML / MLOps &amp; Infrastructure</span>
+            </li>
+            <li>
+              <span class="focus-label" data-i18n="focus_stack_label">Core Stack</span>
+              <span class="focus-value">Python · FastAPI · Docker · Linux · SQL</span>
+            </li>
+            <li>
+              <span class="focus-label" data-i18n="focus_base_label">Location</span>
+              <span class="focus-value" data-i18n="focus_base_value">Almaty, Kazakhstan</span>
+            </li>
+            <li>
+              <span class="focus-label" data-i18n="focus_status_label">Status</span>
+              <span class="focus-value" data-i18n="focus_status_value">Open to ML / MLOps Internships</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. EDUCATION -->
+    <section id="education" class="section" data-section="education">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">01</span>
+          <h2 class="section-title" data-i18n="edu_heading">Education</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-meta" data-i18n="edu_kbtu_period">2024 — Present · 3rd Year</div>
+            <h3 class="card-title" data-i18n="edu_kbtu_name">Kazakh-British Technical University (KBTU)</h3>
+            <p class="card-accent" data-i18n="edu_kbtu_major">B.Sc. in Computer Systems and Software (SITE)</p>
+            <p class="card-text" data-i18n="edu_kbtu_desc">
+              Engineering curriculum emphasizing algorithms, low-level operating systems, relational databases, software architecture, and applied machine learning.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-meta" data-i18n="edu_school_period">Secondary Education · Almaty</div>
+            <h3 class="card-title" data-i18n="edu_school_name">General Education School No. 84</h3>
+            <p class="card-accent" data-i18n="edu_school_track">Mathematics &amp; Physics Foundation</p>
+            <p class="card-text" data-i18n="edu_school_desc">
+              Completed secondary education in Almaty with strong preparation in analytical problem-solving, mathematics, and competitive technical entrance exams.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COMPLETED SUBJECTS -->
+    <section id="subjects" class="section section-alt" data-section="subjects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">02</span>
+          <h2 class="section-title" data-i18n="subj_heading">Completed Subjects &amp; Coursework</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card compact-card">
+            <h3 class="card-title" data-i18n="subj_1_title">Algorithms &amp; Data Structures</h3>
+            <p class="card-text" data-i18n="subj_1_desc">
+              Asymptotic complexity analysis, trees, graphs, dynamic programming, and memory-aware implementations in C++.
+            </p>
+          </article>
+
+          <article class="card compact-card">
+            <h3 class="card-title" data-i18n="subj_2_title">Databases</h3>
+            <p class="card-text" data-i18n="subj_2_desc">
+              Relational schema normalization, indexing, query optimization, transactions, and PostgreSQL / SQLite design.
+            </p>
+          </article>
+
+          <article class="card compact-card">
+            <h3 class="card-title" data-i18n="subj_3_title">Operating Systems</h3>
+            <p class="card-text" data-i18n="subj_3_desc">
+              Linux internals, process scheduling, POSIX threads, synchronization primitives, and virtual memory management.
+            </p>
+          </article>
+
+          <article class="card compact-card">
+            <h3 class="card-title" data-i18n="subj_4_title">Web Development</h3>
+            <p class="card-text" data-i18n="subj_4_desc">
+              RESTful API architecture, authentication flows, backend services with Django/FastAPI, and responsive frontend standards.
+            </p>
+          </article>
+
+          <article class="card compact-card">
+            <h3 class="card-title" data-i18n="subj_5_title">Intro to Machine Learning</h3>
+            <p class="card-text" data-i18n="subj_5_desc">
+              Supervised learning pipelines, feature engineering, cross-validation, tree ensembles, and model evaluation metrics.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ACTIVITIES & HOBBIES -->
+    <section id="activities" class="section" data-section="activities">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">03</span>
+          <h2 class="section-title" data-i18n="act_heading">Industry Events &amp; Activities</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-meta" data-i18n="act_1_tag">Tech Community · Almaty</div>
+            <h3 class="card-title" data-i18n="act_1_title">Kolesa Group Meetup</h3>
+            <p class="card-text" data-i18n="act_1_desc">
+              Attended engineering talks on high-load production systems, practical backend reliability, and applied data workflows in Kazakhstan's tech ecosystem.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-meta" data-i18n="act_2_tag">RIPE NCC · KBTU</div>
+            <h3 class="card-title" data-i18n="act_2_title">Internet Measurement Day (IMD) Almaty</h3>
+            <p class="card-text" data-i18n="act_2_desc">
+              Participated in the RIPE NCC technical session at KBTU exploring BGP routing visibility, internet telemetry, and network resilience in Central Asia.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-meta" data-i18n="act_3_tag">FinTech Engineering</div>
+            <h3 class="card-title" data-i18n="act_3_title">Halyk Tech Meetup</h3>
+            <p class="card-text" data-i18n="act_3_desc">
+              Explored large-scale financial infrastructure practices, deployment pipelines, and engineering standards with industry practitioners.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS -->
+    <section id="projects" class="section section-alt" data-section="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">04</span>
+          <h2 class="section-title" data-i18n="proj_heading">Engineering Projects</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="card-meta" data-i18n="proj_1_type">MLOps · Containerized Inference</span>
+              <span class="status-pill" data-i18n="proj_1_badge">Public Repo</span>
+            </div>
+            <h3 class="card-title" data-i18n="proj_1_title">Pulsar Star Classification Service</h3>
+            <p class="card-text" data-i18n="proj_1_desc">
+              End-to-end machine learning service trained on the HTRU2 pulsar dataset with MLflow experiment tracking, a FastAPI prediction backend, Streamlit UI, and multi-container Docker Compose orchestration.
+            </p>
+            <div class="tag-row" aria-label="Technologies used">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">MLflow</span>
+              <span class="tag">scikit-learn</span>
+              <span class="tag">Docker Compose</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/K4s-yml/ml-fastapi-docker"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="proj_1_link"
+              >View on GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="card-meta" data-i18n="proj_2_type">Geospatial ML · Data Engineering</span>
+              <span class="status-pill status-pill-muted" data-i18n="proj_2_badge">Private Course Repo</span>
+            </div>
+            <h3 class="card-title" data-i18n="proj_2_title">Kazakhstan Wildfire Risk Prediction Pipeline</h3>
+            <p class="card-text" data-i18n="proj_2_desc">
+              Spatio-temporal machine learning pipeline integrating NASA FIRMS satellite fire detections, Open-Meteo historical weather telemetry, and Google Earth Engine features across a 1,320-cell national grid.
+            </p>
+            <div class="tag-row" aria-label="Technologies used">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NASA FIRMS</span>
+              <span class="tag">Open-Meteo API</span>
+              <span class="tag">Earth Engine</span>
+            </div>
+            <p class="private-note" data-i18n="proj_2_note">
+              Repository kept private during active team coursework; architecture walkthrough available upon request.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FUTURE PLANS -->
+    <section id="plans" class="section" data-section="plans">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">05</span>
+          <h2 class="section-title" data-i18n="plans_heading">Future Academic &amp; Career Plans</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-meta" data-i18n="plans_1_tag">Graduate Studies · 2028+</div>
+            <h3 class="card-title" data-i18n="plans_1_title">Master's Degree in CS / Infrastructure / MLOps</h3>
+            <p class="card-text" data-i18n="plans_1_desc">
+              Preparing for international graduate admission in Europe, the United States, or East Asia with a focus on distributed systems, cloud infrastructure, and scalable machine learning engineering.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-meta" data-i18n="plans_2_tag">Engineering Trajectory</div>
+            <h3 class="card-title" data-i18n="plans_2_title">ML, MLOps &amp; Infrastructure Engineering</h3>
+            <p class="card-text" data-i18n="plans_2_desc">
+              Deepening practical expertise in Linux administration, container orchestration, CI/CD automation, and model serving pipelines to build dependable production AI systems.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section id="contact" class="section section-alt" data-section="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">06</span>
+          <h2 class="section-title" data-i18n="contact_heading">Contact &amp; Safe Outreach</h2>
+        </div>
+
+        <div class="grid-2 contact-grid">
+          <div class="card">
+            <h3 class="card-title" data-i18n="contact_direct_title">Developer Profile</h3>
+            <p class="card-text" data-i18n="contact_direct_desc">
+              For internship opportunities, engineering collaboration, or technical questions, inspect my public repositories on GitHub or prepare a structured note using the form.
+            </p>
+            <div class="contact-links">
+              <a
+                href="https://github.com/K4s-yml"
+                class="btn btn-secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="contact_github_btn"
+              >github.com/K4s-yml ↗</a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="card contact-form" novalidate>
+            <h3 class="card-title" data-i18n="form_heading">Prepare an Inquiry</h3>
+
+            <div class="form-group">
+              <label for="sender-name" data-i18n="form_name_label">Your Name</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="name"
+                maxlength="80"
+                required
+                data-i18n-placeholder="form_name_placeholder"
+                placeholder="Alexey / Aigerim"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="sender-topic" data-i18n="form_topic_label">Topic</label>
+              <select id="sender-topic" name="topic">
+                <option value="mlops" data-i18n="form_topic_mlops">ML / MLOps Internship</option>
+                <option value="project" data-i18n="form_topic_project">Project Collaboration</option>
+                <option value="academic" data-i18n="form_topic_academic">Academic / Course Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message" data-i18n="form_msg_label">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                maxlength="600"
+                required
+                data-i18n-placeholder="form_msg_placeholder"
+                placeholder="Write a brief message..."
+              ></textarea>
+            </div>
+
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-primary" data-i18n="form_submit">Validate &amp; Format Message</button>
+
+            <div id="formatted-preview" class="formatted-preview" hidden>
+              <div class="preview-header">
+                <span data-i18n="preview_title">Sanitized Message Preview</span>
+                <button type="button" id="copy-preview-btn" class="btn-copy" data-i18n="preview_copy">Copy Text</button>
+              </div>
+              <pre id="preview-output"></pre>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. PRIVACY -->
+  <footer id="privacy" class="site-footer" data-section="privacy">
+    <div class="container footer-inner">
+      <div class="privacy-block">
+        <h2 class="footer-title" data-i18n="privacy_heading">Privacy Statement</h2>
+        <p class="footer-text" data-i18n="privacy_text">
+          This static website uses zero tracking cookies, third-party analytics, or server-side databases. Only your selected interface language (kk, ru, or en) is saved locally in browser storage. No personal phone numbers, residential addresses, grades, or private email addresses are published here.
+        </p>
+      </div>
+      <p class="footer-copy" data-i18n="footer_copy">© 2026 Niyazbekov Olzhas · Built with semantic HTML, CSS &amp; Vanilla JS.</p>
+    </div>
+  </footer>
+</body>
+</html>
