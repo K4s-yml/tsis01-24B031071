@@ -88,7 +88,7 @@ window.SITE_TRANSLATIONS = {
 
     form_heading: "Prepare an Inquiry",
     form_name_label: "Your Name",
-    form_name_placeholder: "Alexey / Aigerim",
+    form_name_placeholder: "Alikhan / Aigerim",
     form_topic_label: "Topic",
     form_topic_mlops: "ML / MLOps Internship",
     form_topic_project: "Project Collaboration",
@@ -278,7 +278,7 @@ window.SITE_TRANSLATIONS = {
     subj_4_title: "Веб-әзірлеу",
     subj_4_desc: "REST API архитектурасы, аутентификация тетіктері, Django/FastAPI бэкенд сервистері және бейімделгіш интерфейс.",
     subj_5_title: "Машиналық оқытуға кіріспе",
-    subj_5_desc: "Мұғаліммен оқыту пайплайндары, белгілерді құрастыру, кросс-валидация, шешім ағаштары ансамбльдері және модель метрикалары.",
+    subj_5_desc: "Бақыланатын оқыту (supervised learning) пайплайндары, белгілерді құрастыру, кросс-валидация, шешім ағаштары ансамбльдері және модель метрикалары.",
 
     act_heading: "Салалық іс-шаралар мен белсенділік",
     act_1_tag: "IT-қауымдастық · Алматы",
@@ -318,7 +318,7 @@ window.SITE_TRANSLATIONS = {
 
     form_heading: "Хабарлама дайындау",
     form_name_label: "Атыңыз",
-    form_name_placeholder: "Алексей / Айгерім",
+    form_name_placeholder: "Әлихан / Айгерім",
     form_topic_label: "Тақырып",
     form_topic_mlops: "ML / MLOps тағылымдамасы",
     form_topic_project: "Бірлескен жоба",
