@@ -68,5 +68,9 @@
 * `FR-08`, `FR-09`, `NFR-02`, `NFR-04`, `NFR-05`
 * Deliverable: Client-side contact form validation, mobile drawer menu (`data-testid="menu"`), subtle reduced-motion-safe animations, localized `404.html`, cross-browser/manual peer testing, and HTTPS deployment to InfinityFree.
 
+### Future backlog (not in v1.0)
+* `BL-01` (low): user feedback channel such as a rating or a short message that actually reaches the author. Requested by a classmate during the live test on 2026-12-06.
+* `BL-02` (low): automated browser tests on every commit.
+
 ## 8. Teacher Supervision Checkpoint Log (Requirements)
 * **Checkpoint #01 (Requirements Approval):** Baseline documented on `2026-12-05` prior to implementation; any post-checkpoint adjustments will be recorded here and in `docs/08_checkpoints.md`.

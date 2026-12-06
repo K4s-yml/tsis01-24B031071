@@ -1,0 +1,25 @@
+PASS - T-16 html lang follows kk/ru/en 
+PASS - T-16 aria-label 'brand' differs in all 3 languages ['Niyazbekov Olzhas — home', 'Ниязбеков Олжас — басты бет', 'Ниязбеков Олжас — на главную']
+PASS - T-16 aria-label 'tags' differs in all 3 languages ['Technologies used', 'Используемые технологии', 'Қолданылған технологиялар']
+PASS - T-16 aria-label 'nav' differs in all 3 languages ['Primary navigation', 'Негізгі навигация', 'Основная навигация']
+PASS - T-15 inputs reference #form-feedback 
+PASS - T-15 empty name -> aria-invalid=true 
+PASS - T-15 name valid -> flag cleared, short message flagged 
+PASS - T-15 valid submit clears aria-invalid 
+PASS - T-17 angle brackets still stripped in preview (AC-04 kept) ArrayT and x 5 bbold/b fine
+PASS - T-17 feedback re-translates on language switch 
+PASS - T-17 missing kk key falls back to English ru='Ваше имя' kk='Your Name'
+PASS - T-18 copy success shows 'Copied' 
+PASS - T-18 label returns to 'Copy Text' after one delay 
+PASS - T-18 clipboard failure -> localized manual-copy hint 
+PASS - T-18 manual-copy hint re-translates 
+PASS - T-17 all 8 data-section blocks present []
+PASS - T-17 no horizontal scroll at 375 px 
+PASS - T-17 mobile menu opens 
+PASS - T-17 Escape closes mobile menu 
+PASS - T-17 404 page switches to kk 
+PASS - T-17 404 page switches to ru 
+PASS - T-17 404 page switches to en 
+PASS - T-17 no console errors 
+
+23/23 checks passed

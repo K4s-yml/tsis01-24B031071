@@ -1,4 +1,4 @@
-URL: https://
+URL: https://tsis01-24b031071.ifree.page
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required
+Known limitations: Non-English text needs JavaScript; the static fallback is English; Contact form only composes and copies a message and does not send email; Angle brackets are stripped from contact text (for example Array<T> becomes ArrayT); Tested mainly in Chrome; automated checks run in headless Chromium only; Free InfinityFree hosting adds ?i=1 on first visit and has resource limits.

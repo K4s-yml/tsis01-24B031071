@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031071",
+  "full_name": "Niyazbekov Olzhas",
+  "group": "Tue, 13 - 16",
+  "site_url": "https://tsis01-24b031071.ifree.page",
+  "repo_url": "https://github.com/K4s-yml/tsis01-24B031071",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Gemini",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,11 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Non-English text needs JavaScript; the static fallback is English",
+    "Contact form only composes and copies a message and does not send email",
+    "Angle brackets are stripped from contact text (for example Array<T> becomes ArrayT)",
+    "Tested mainly in Chrome; automated checks run in headless Chromium only",
+    "Free InfinityFree hosting adds ?i=1 on first visit and has resource limits"
+  ]
 }
