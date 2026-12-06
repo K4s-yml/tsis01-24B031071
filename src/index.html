@@ -15,8 +15,8 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#intro" class="brand" aria-label="Niyazbekov Olzhas Home">
-        <svg class="brand-mark" width="34" height="34" viewBox="0 0 36 36" role="img" aria-label="ON geometric monogram">
+      <a href="#intro" class="brand" data-i18n-aria="aria_home" aria-label="Niyazbekov Olzhas Home">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 36 36" role="img" data-i18n-aria="aria_monogram" aria-label="ON geometric monogram">
           <rect x="1.5" y="1.5" width="33" height="33" rx="8" fill="#101C30" stroke="#D9C39E" stroke-width="1.5"/>
           <circle cx="13" cy="18" r="5.5" fill="none" stroke="#E5D4B7" stroke-width="1.8"/>
           <path d="M22 23.5V12.5L28 23.5V12.5" fill="none" stroke="#E5D4B7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -24,7 +24,7 @@
         <span class="brand-name" data-i18n="brand_name">Olzhas N.</span>
       </a>
 
-      <nav class="desktop-nav" aria-label="Primary Navigation">
+      <nav class="desktop-nav" data-i18n-aria="aria_nav_primary" aria-label="Primary Navigation">
         <a href="#education" data-i18n="nav_education">Education</a>
         <a href="#subjects" data-i18n="nav_subjects">Subjects</a>
         <a href="#activities" data-i18n="nav_activities">Activities</a>
@@ -55,7 +55,7 @@
       </div>
     </div>
 
-    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" hidden>
+    <nav id="mobile-nav" class="mobile-nav" data-i18n-aria="aria_nav_mobile" aria-label="Mobile Navigation" hidden>
       <div class="container mobile-nav-inner">
         <a href="#education" data-i18n="nav_education">Education</a>
         <a href="#subjects" data-i18n="nav_subjects">Subjects</a>
@@ -87,7 +87,7 @@
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Engineering Focus Summary">
+        <aside class="hero-card" data-i18n-aria="aria_hero" aria-label="Engineering Focus Summary">
           <div class="card-badge" data-i18n="focus_badge">SYSTEM PROFILE</div>
           <ul class="focus-list">
             <li>
@@ -242,7 +242,7 @@
             <p class="card-text" data-i18n="proj_1_desc">
               End-to-end machine learning service trained on the HTRU2 pulsar dataset with MLflow experiment tracking, a FastAPI prediction backend, Streamlit UI, and multi-container Docker Compose orchestration.
             </p>
-            <div class="tag-row" aria-label="Technologies used">
+            <div class="tag-row" data-i18n-aria="aria_tech" aria-label="Technologies used">
               <span class="tag">Python</span>
               <span class="tag">FastAPI</span>
               <span class="tag">MLflow</span>
@@ -269,7 +269,7 @@
             <p class="card-text" data-i18n="proj_2_desc">
               Spatio-temporal machine learning pipeline integrating NASA FIRMS satellite fire detections, Open-Meteo historical weather telemetry, and Google Earth Engine features across a 1,320-cell national grid.
             </p>
-            <div class="tag-row" aria-label="Technologies used">
+            <div class="tag-row" data-i18n-aria="aria_tech" aria-label="Technologies used">
               <span class="tag">Python</span>
               <span class="tag">Pandas</span>
               <span class="tag">NASA FIRMS</span>
@@ -345,6 +345,7 @@
               <input
                 type="text"
                 id="sender-name"
+                aria-describedby="form-feedback"
                 name="name"
                 maxlength="80"
                 required
@@ -366,6 +367,7 @@
               <label for="sender-message" data-i18n="form_msg_label">Message</label>
               <textarea
                 id="sender-message"
+                aria-describedby="form-feedback"
                 name="message"
                 rows="4"
                 maxlength="600"
