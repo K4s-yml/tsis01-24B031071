@@ -150,6 +150,7 @@
       feedback.classList.remove("is-error", "is-success");
 
       if (cleanName.length < 2) {
+        feedback.setAttribute("data-i18n", "err_name_short");
         feedback.textContent = dict.err_name_short || "Please enter your name.";
         feedback.classList.add("is-error");
         previewBox.hidden = true;
@@ -158,6 +159,7 @@
       }
 
       if (cleanMessage.length < 10) {
+        feedback.setAttribute("data-i18n", "err_msg_short");
         feedback.textContent = dict.err_msg_short || "Please enter a longer message.";
         feedback.classList.add("is-error");
         previewBox.hidden = true;
@@ -174,6 +176,7 @@
         cleanMessage
       ].join("\n");
 
+      feedback.setAttribute("data-i18n", "msg_ready");
       feedback.textContent = dict.msg_ready || "Message validated.";
       feedback.classList.add("is-success");
       previewOutput.textContent = formatted;
